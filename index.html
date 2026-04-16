@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Tabelas</title>
+</head>
+<body>
+
+    <header>
+        <h1>Tabelas</h1>
+    </header>
+
+    <main>
+
+        <table border="1">
+            <!-- Não se usa mais border no html, apenas no CSS -->
+
+            <caption>Ranking das linguagens de programação, conforme o índice TIOBE.</caption>
+            <!-- caption sempre está dentro da table -->
+            
+            <thead>
+                <tr>
+                    <th scope="col">Posição</th>
+                    <th scope="col">Linguagem de programação</th>
+                    <th scope="col">Clasificações</th>
+                </tr>
+            </thead>
+            <!-- thead é o 'título'/cabeçalho da tabela, ajuda na semântica, como no uso de ferramentas de narração para cegos -->
+            <!-- tr é uma linha da tabela, th é o "título" dentro da tabela-->
+            <!-- scope="col" indica que a célula do cabeçalho é referente a todos os valores abaixo dela, também ajuda na semântica -->
+
+            <tbody>
+            <tr>
+                <td>1</td>
+                <td>Python</td>
+                <td>20,97%</td>
+            </tr>
+            <!-- td é a 'data' da tabela, a informação dentro da tabela-->
+
+            <tr>
+                <td>2</td>
+                <td rowspan="2">C/C++</td>
+                <td>12,34%</td>
+            </tr>
+
+            <tr>
+                <td>3</td>
+                <!-- <td>C++</td> -->
+                <td>8,03%</td>
+            </tr>
+
+            <tr>
+                <td>4</td>
+                <td>Java</td>
+                <td>7,79%</td>
+            </tr>
+            </tbody>
+            <!-- tbody é o corpo da tabela, também ajuda na semântica como o thead -->
+
+            <tfoot>
+                <tr>
+                    <td colspan="2">Total</td>
+                    <!-- <td></td> -->
+                    <td>49,13%</td>
+                </tr>
+                <!-- colspan="" mescla 2 células horizontalmente, rowspan="" mescla verticalmente -->
+            </tfoot>
+            <!-- tfoot é o rodapé da tabela, também ajuda na semântica como o thead -->
+
+        </table>
+
+        <br><br><br><br>
+        
+        <table border="1">
+
+            <thead>
+            <tr>
+                <td colspan="2" rowspan="2">1</td>
+                <!-- <td>2</td> -->
+                <td>3</td>
+                <td>4</td>
+            </tr>
+            </thead>
+
+            <tbody>
+            <tr>
+                <td>5</td>
+                <td>6</td>
+                <td>7</td>
+                <td>8</td>
+            </tr>
+
+            <tr>
+                <td>9</td>
+                <td>10</td>
+                <td colspan="2" rowspan="3">11</td>
+                <!-- <td>12</td> -->
+            </tr>
+
+            <tr>
+                <td>13</td>
+                <td>14</td>
+                <!-- <td>15</td> -->
+                <!-- <td>16</td> -->
+            </tr>
+
+            <tr>
+                <td>17</td>
+                <td>18</td>
+                <!-- <td>19</td> -->
+                <!-- <td>20</td> -->
+            </tr>
+            </tbody>
+
+            <!-- Não é possível mesclar células de regiões diferentes -->
+
+        </table>
+    </main>
+    
+</body>
+</html>
